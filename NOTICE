@@ -1,7 +1,12 @@
 hisense-a9-kernel
 Copyright 2026 dmayala
 
-Patches against the Linux kernel, GPL-2.0-only (COPYING), like the kernel.
+Linux patches and modules are GPL-2.0-only (COPYING), except per-file SPDX terms.
+Supporting userspace/build helpers retain their own Apache/BSD/MIT notices.
+See docs/los24-corresponding-source.md and docs/release-third-party.md.
+RC1-A metadata and source gaps: scripts/mainline/kernel/rc1/RC1-E.md.
+Upstream SPDX licence texts/exceptions: scripts/mainline/kernel/rc1/LICENSES/.
+These sources/notices do not close the retained-object binary rebuild gaps.
 
 This repository contains no Hisense or Qualcomm firmware unless listed above.
 Device firmware, vendor binaries and the E Ink waveform are extracted by the
